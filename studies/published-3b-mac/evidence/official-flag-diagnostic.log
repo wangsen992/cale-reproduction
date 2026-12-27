@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<ORIGINAL_MAC_WORKSPACE>/studies/author-full-audit-01/upstream/labs/local_mac_lab/verify_cold_standalone_rcm.py", line 239, in <module>
+    verify_cold_checkpoint(
+  File "<ORIGINAL_MAC_WORKSPACE>/studies/author-full-audit-01/official-env/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<ORIGINAL_MAC_WORKSPACE>/studies/author-full-audit-01/upstream/labs/local_mac_lab/verify_cold_standalone_rcm.py", line 81, in verify_cold_checkpoint
+    model, man = load_cold_standalone_rcm(ckpt_path, prefer_mps=prefer_mps)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ORIGINAL_MAC_WORKSPACE>/studies/author-full-audit-01/upstream/labs/local_mac_lab/mac_core_runtime.py", line 1055, in load_cold_standalone_rcm
+    op = _instantiate_core_op_from_sd(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<ORIGINAL_MAC_WORKSPACE>/studies/author-full-audit-01/upstream/labs/local_mac_lab/mac_core_runtime.py", line 944, in _instantiate_core_op_from_sd
+    raise ValueError(f"Unknown standalone core op kind: {kind}")
+ValueError: Unknown standalone core op kind: hybrid_dense_routed_moe

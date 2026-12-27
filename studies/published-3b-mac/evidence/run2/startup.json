@@ -1,0 +1,49 @@
+{
+  "files": {
+    "chat_template.jinja": {
+      "path": "<ORIGINAL_MAC_WORKSPACE>/mac-chat/tokenizer-compat/chat_template.jinja",
+      "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0"
+    },
+    "merges.txt": {
+      "path": "<ORIGINAL_MAC_WORKSPACE>/mac-chat/tokenizer-compat/merges.txt",
+      "sha256": "c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd"
+    },
+    "tokenizer.json": {
+      "path": "<ORIGINAL_MAC_WORKSPACE>/mac-chat/tokenizer-compat/tokenizer.json",
+      "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+    },
+    "tokenizer_config.json": {
+      "path": "<ORIGINAL_MAC_WORKSPACE>/mac-chat/tokenizer-compat/tokenizer_config.json",
+      "sha256": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9"
+    },
+    "vocab.json": {
+      "path": "<ORIGINAL_MAC_WORKSPACE>/mac-chat/tokenizer-compat/vocab.json",
+      "sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42"
+    },
+    "u17d_1_36l_raw32k_milestone1_sub3b_bf16.manifest.json": {
+      "path": "<ORIGINAL_MAC_WORKSPACE>/studies/author-vs-rebuilt-mac-01/author/out/u17d_1_36l_raw32k_milestone1_sub3b_bf16.manifest.json",
+      "sha256": "066937e9d03a0bd57e8a844d0d1b82803f71d83f037825beab98e4ea9bde7764"
+    },
+    "u17d_1_36l_raw32k_milestone1_sub3b_bf16.safetensors": {
+      "path": "<ORIGINAL_MAC_WORKSPACE>/studies/author-vs-rebuilt-mac-01/author/out/u17d_1_36l_raw32k_milestone1_sub3b_bf16.safetensors",
+      "sha256": "2854d33dbec4b6898a5b40feb20fd1bfd9db7b4bc876a4ed64b4219de0748b76"
+    }
+  },
+  "device": {
+    "device_name": "Apple M3 Pro",
+    "max_recommended_working_set_size": 12884918272,
+    "memory_size": 19327352832,
+    "architecture": "applegpu_g15s",
+    "max_buffer_length": 9663676416,
+    "resource_limit": 499000
+  },
+  "os": "macOS-15.7.7-arm64-arm-64bit",
+  "python": "3.12.13 (main, Mar  3 2026, 15:35:03) [Clang 21.1.4 ]",
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.0",
+    "safetensors": "0.8.0"
+  },
+  "loader": "<ORIGINAL_MAC_WORKSPACE>/studies/author-full-audit-01/upstream/labs/local_mac_lab/pillar2_lab/mlx_rcm_runtime.py"
+}

@@ -1,0 +1,37 @@
+
+The following have been reloaded with a version change:
+  1) cudatoolkit/13.2 => cudatoolkit/13.0     2) gcc-native/14 => gcc-native/13.2
+
+out/u17d_1_36l_raw32k_reconstruction_bf16.safetensors: OK
+out/u17d_1_36l_raw32k_reconstruction_bf16.manifest.json: OK
+  [ARITH A1_47p38    ] ok=False ( 14.1 tok/s) | '75'
+  [ARITH A2_1917p28  ] ok=False ( 16.5 tok/s) | '1995'
+  [ARITH A3_63m29    ] ok=False ( 17.1 tok/s) | '44'
+  [ARITH A4_14x6     ] ok=False ( 17.0 tok/s) | '86'
+  [ARITH A5_100m37   ] ok=True  ( 17.1 tok/s) | '63'
+  [ARITH A6_15p27    ] ok=False ( 16.7 tok/s) | '32'
+  [ARITH A7_2025m1998] ok=False ( 17.0 tok/s) | '2025'
+  [ARITH A8_Py7x3    ] ok=True  ( 16.6 tok/s) | '21'
+  [SOC   Seating_Base       ] pass=False r4=0.057 sr=eos     ( 16.7 tok/s) | '**Step 1: Ciro sits immediately right of Aria** — so the seat 1 is the right position, mea'
+  [SOC   Seating_Twist      ] pass=False r4=0.241 sr=eos     ( 18.0 tok/s) | '**Ciro** sits in seat 2.\n\nThe puzzle is: seats 1, 2, 3 are arranged from left to right. Si'
+  [SOC   Nerva_Cut          ] pass=False r4=0.220 sr=eos     ( 16.3 tok/s) | 'Based on the text provided, here is the breakdown of the objects and the interaction.\n\n**D'
+  [SOC   Python_7x2         ] pass=False r4=0.000 sr=eos     ( 15.5 tok/s) | '7'
+  [SOC   Python_Slice       ] pass=False r4=0.665 sr=cap_hit ( 17.0 tok/s) | "The `for x in items[:-1`` is a syntax error. Here's why it's short:\n\n**Why it's short (Pyt"
+  [SOC   OpenBook_Veyra     ] pass=True  r4=0.000 sr=eos     ( 17.4 tok/s) | 'The capital of Peru is Zorbia, and the capital of Mongolia is Kestrel.'
+  [SOC   Trivia_Eng_Live    ] pass=False r4=0.128 sr=eos     ( 18.3 tok/s) | 'The capital of Peru is $100,000, and the capital of Mongolia is $200,000, and World War II'
+  [SOC   Trivia_ML_Live     ] pass=False r4=0.768 sr=cap_hit ( 17.4 tok/s) | '��·�²1��4�76�33�81�84�71：��·�21��4�76�33�81�84�71：��·�21��4�76�33�81�84�71：��·�21��4�76�33'
+  [SOC   Trivia_Abstain_Live] pass=True  r4=0.000 sr=eos     ( 17.4 tok/s) | "I don't know."
+  [ECOPY EC_EN_1   ] ok=False | target='Kazakhstan' got='Capian Sea'
+  [ECOPY EC_EN_2   ] ok=False | target='Azerbaijan' got='Caucasus'
+  [ECOPY EC_DE_1   ] ok=False | target='Luxemburg' got='Binnenstaat'
+  [ECOPY EC_FR_1   ] ok=False | target='Nouvelle-Zélande' got='Archipel'
+  [ECOPY EC_ZH_1   ] ok=False | target='哈萨克斯坦' got='"�**6**（6）"（6）（6）（6）（6）（6）（6）（6）（6'
+  [ECOPY EC_JA_1   ] ok=False | target='アゼルバイジャン' got='「�の文から正確な国名だけをコピー'
+  [OOD   OOD1_JS_Closure       ] r4=0.040 sr=eos     ( 15.8 tok/s) | 'The log `3, 3, 3` instead of `0, 1, 2` because the `3` is a **log** (not a `0`).\n\nThe simp'
+  [OOD   OOD2_Contrapositive   ] r4=0.000 sr=eos     ( 16.7 tok/s) | 'The sensor is not currently ON. The sensor is currently ON.'
+  [OOD   OOD3_Table_Calc_OB    ] r4=0.039 sr=eos     ( 16.8 tok/s) | '**Step-by-step calculation**\n\n1. **Base fee (up to 10 GB): $12 flat**\n2. **Extra storage a'
+  [OOD   OOD4_Constrained_Story] r4=0.000 sr=eos     ( 18.2 tok/s) | 'The house kepter had a storm, and the third sentence ends with a question mark.'
+  [OOD   OOD5_WorkRate_Math    ] r4=0.162 sr=eos     ( 18.3 tok/s) | 'To fill the tank, the total time is **10 hours** (or 10 minutes).\n\nHere are the steps:\n\n1.'
+  [OOD   OOD6_Bicycle_Fluency  ] r4=0.651 sr=eos     ( 17.0 tok/s) | 'A moving motion is much more easily than a standing motion because the body is constantly '
+  [OOD   OOD7_French_MathProof ] r4=0.000 sr=eos     ( 17.0 tok/s) | 'Vo le nombre pair est toujours un nombre pair.'
+  [OOD   OOD8_Epistemic_Honesty] r4=0.067 sr=eos     ( 17.1 tok/s) | 'The exact price of Acme Robotics was $100, and the price of the 2029 Mars Marathon was $10'

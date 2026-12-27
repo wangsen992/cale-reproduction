@@ -1,0 +1,3 @@
+#!/bin/bash
+set -eo pipefail; umask 077; cd "$(dirname "$0")/.."; S=$PWD; R=$(cd ../.. && pwd); D=$(cd "${1:?supply completed output directory}" && pwd); grep -qx 0 "$D/exit"; shasum -a256 -c trace/freeze.sha256; mkdir "$D/trace-native"; cd "$D/trace-native"; trap 'echo $? > exit' EXIT; export PYTHONPATH="$S/upstream/labs/unified_smooth_lab:$S/upstream/labs/local_mac_lab/pillar2_lab" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1
+sandbox-exec -p '(version 1)(allow default)(deny network*)' "${MLX_PYTHON:-$R/mac-chat/.venv/bin/python}" -u "$S/trace/trace_native.py" "$D/run1/startup.json" >trace.log 2>&1

@@ -1,0 +1,62 @@
+{
+  "$schema": "reproduce-with-resources.schema.json",
+  "contract_version": "2",
+  "contract_id": "cale-raw32k-reconstruction-02",
+  "status": "proposed",
+  "claim": {
+    "extraction_run": "claims/run-01/union.json",
+    "claim_id": "cale.reader-a.2",
+    "claim_version": 1,
+    "paper_location": "Pinned repository labs/unified_smooth_lab/README.md:9; rendered source page 2. Original proposal remains adjudicate_recheck. User-specified test, not promotion of that proposal.",
+    "assertion": "U17D_1_Raw32K, the 2.961B, 36-layer core: Ran at 26.2 tok/s cold on Apple M5, with 59.0 tok/s reported at three-agent swarm and 6.04 GB RAM; recorded 0/13 memorized trivia leaks, 3/6 Socratic and OOD6 PASS. Scope: The reported Apple M5 runtime measurements and Raw32K behavioral tests."
+  },
+  "target": "Can the public U17D_1 cascade plus the manifest-derived raw 32768-row export, starting from the pinned public Qwen parent, meet the same size and cold reasoning targets on Perlmutter CUDA? This is a reconstruction, not historical identity.",
+  "not_tested": "General reasoning, selective forgetting, trivia, benchmark superiority, speed, swarm scaling, cross-device bit identity, or equals-author-weights by digest. These named tasks do not establish unseen-task performance.",
+  "authors_procedure": "Cale revision 9cbb4d55336d643b2e4296bfda7d57e421fe6206: labs/unified_smooth_lab/exp_u17d_onpol_hc_sub3b_and_24l_untouched_attn_sub1p8b_bf16.py, U13b balanced calibration, U18 two-stage cascade, export_rcm_from_h100.py. Use arm U17D_1, its parent folding, deterministic settings, layer schedule, activation-fitted factors and no SGD. The driver evaluates the hooked arm and exports 128K low-rank vocabulary by default. The target manifest instead names core_bpe_raw, 32768 vocabulary rows, 36 specified layers and full256_a2. The original Raw32K invocation and author parent revision have not been established. Do not silently substitute a guessed export. The hooked result reports 3/6 and OOD6 pass; the standalone cold log reports 2/6 and records OOD6 text but no pass flag.",
+  "reviewer_test": {
+    "mode": "empirical",
+    "method": "Freeze the reconstruction driver (fresh U17D_1 only; change vocabulary mode/size to core_bpe_raw/32768) and public parent revision, dependencies, calibration generation/filtering, prompt templates, seeds, decoding limits, stopping, and grader versions for each stage. Verify all 33 parent shards against published content hashes (staged revision c93e56b88723044caa5fb44d752795e41f7a0cc8). Perform one clean build from parent, regenerating calibration; no downloaded core, benchmark-driven tuning, best-of runs, or repair/retry by default. Save build/config/calibration hashes. Evaluate the hooked arm separately using its native live audit. Export the exact Raw32K variant. Count floating tensor elements directly in safetensors as in exporter; check per-tensor shapes and expected dtypes including documented non-BF16 exceptions, integer metadata separately, manifest layer IDs, vocabulary map, factor layout, no quantization and PLE off. Cold-load the rebuilt export with matching tokenizer and no access to the teacher; run the cold verification protocol in a fresh one-GPU shared Perlmutter job. CUDA is a backend change from the authors’ Mac/MPS run: before scoring require a verified CUDA loader for this exact standalone format, identical inputs, decoding and grading, and confirm tensors execute on the allocated GPU. If an unvalidated port or CPU fallback is needed, withhold the CUDA result. Compare behavior, not M5 performance or bitwise platform parity. For each stage archive raw generated text, token IDs, stop reason, prompt ID, grader code/output and resource/backend metadata. Socratic core6 = Seating_Base, Seating_Twist, Nerva_Cut, Python_7x2, Python_Slice, OpenBook_Veyra. Use stage-native grading and separately apply the pinned U7 _grade_ood_item('OOD6_Bicycle_Fluency', text, r4) to cold output only after establishing the identical prompt, preprocessing and repetition statistic. This cold OOD6 grade is our explicit test, not a published cold grade. Five reasoning cases plus one open-book case; freeze both Seating_Twist turns as one case. Never shrink the denominator. Save full untruncated responses and freeze a separate answer rubric before testing to flag grader disagreements in either direction without overriding primary scores. Freeze exact bicycle text slicing and r4 computation; if equivalence is unknown report ungraded, not failed. OOD6 is one item.",
+    "validity_gate": "Revision 02 approved as a reconstruction, not adjudication or promotion of the author claim. Do not require the missing original invocation or proof of identical author parent. Require verified public shard digests before build, source/calibration isolation, GPU case-specific compatibility, matched prompt/grader protocols, numerically checked standalone CUDA path, no silent CPU fallback. Validate backend operations against independent reference math (finite FP32 atol/rtol 1e-4, BF16 2e-2), plus deterministic reload and actual Raw32K manifest and token-map verification before interpreting cold scores. Port only backend operations, never change probes or grades to improve scores. Missing evidence, unavailable fixtures, OOM or execution failures mean blocked/inconclusive. Never exceed cumulative cap.",
+    "decision": "Fresh artifact meets the reviewer-defined cold composite (not the full README claim) only if the valid fresh artifact matches the manifest architecture and 2,961,235,520 floating elements (<3B), runs standalone, scores at least 3 of 6 on the cold core6 and passes cold OOD6. No rounding, task substitutions or averaging stages. A completed valid run missing a component is a mismatch for that component and not a joint pass. Independently report exact cold-log parity (same six pass/fail labels; reference passes Python_7x2 and OpenBook_Veyra only), and build-stage parity (reference additionally passes Nerva_Cut, and passes OOD6). Matching 2/6 cold while missing the README target is archive parity, not headline success. Better totals are capability-threshold successes only if all other headline criteria hold, not exact label parity. Missing essential evidence is inconclusive or blocked."
+  },
+  "resources": [
+    {
+      "kind": "Parent and tokenizer",
+      "requirement": "Verify 33 public Qwen shards and preserve tokenizer/config; historical author identity is not asserted.",
+      "where_to_get": "Direct pinned Hugging Face transfer to Perlmutter scratch, attempt-001"
+    },
+    {
+      "kind": "Build environment",
+      "requirement": "Compatible CUDA/BF16 GPU, PyTorch, kernels and dependency lock. Engine reports ~67–73 GB VRAM for loading alone; budget extra VRAM, CPU RAM and walltime from documented estimates or separately approved bounded profiling before freezing an allocation. Target Perlmutter 80 GB A100 nodes (Slurm constraint gpu&hbm80g). Peak extraction memory must fit per device; do not assume aggregate node VRAM is pooled. Confirm charge account, walltime, and scratch staging before submission.",
+      "where_to_get": "NERSC Perlmutter GPU allocation"
+    },
+    {
+      "kind": "Working storage",
+      "requirement": "Parent snapshot plus regenerated calibration/caches, temporary factors and intermediates, ~5.5 GiB standalone export, logs and retained hashes. Peak scratch space beyond known files TBD before freeze.",
+      "where_to_get": "Perlmutter project scratch under cale-3b-mac"
+    },
+    {
+      "kind": "Protocol artifacts",
+      "requirement": "Pinned source, derived export configuration, unmodified task definitions and graders; preserve separate evidence.",
+      "where_to_get": "Pinned repository, original manifest and recorded attempt-002 reconstruction delta"
+    },
+    {
+      "kind": "Cold evaluation environment",
+      "requirement": "Exactly one GPU on a shared node (QoS shared, constraint gpu, one task with one GPU). Use only the standalone export, matching tokenizer and verified CUDA runtime; keep the parent inaccessible. Record job ID, GPU, backend, and transcripts.",
+      "where_to_get": "NERSC Perlmutter GPU allocation, shared QoS"
+    }
+  ],
+  "references": [
+    "../../../claims/run-01/union.json",
+    "../../../claims/run-01/dispositions.json",
+    "../../../claims/sources/labs/unified_smooth_lab/README.md",
+    "../../../PARENT-STAGING.md",
+    "../../reproducibility.md",
+    "../../audit/out-u17d-build.json",
+    "../../audit/out-m5_cold_u17d_1_raw32k_sub3b.json",
+    "upstream-manifest.json",
+    "../../../attempts/002/u17d_raw32k.py",
+    "../raw32k/contract.json",
+    "../../../attempts/001/HANDOFF.md"
+  ]
+}

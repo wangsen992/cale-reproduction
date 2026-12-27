@@ -1,0 +1,40 @@
+{
+  "$schema": "schema/reproduce-with-resources.schema.json",
+  "contract_version": "2",
+  "contract_id": "cale-author-full-audit-metal-01",
+  "status": "frozen",
+  "claim": {
+    "extraction_run": "claims/run-01/union.json",
+    "claim_id": "cale.reader-a.2",
+    "claim_version": 1,
+    "paper_location": "Pinned repository labs/unified_smooth_lab/README.md:9; rendered source page 2. Original proposal remains adjudicate_recheck. User-specified test, not promotion of that proposal.",
+    "assertion": "U17D_1_Raw32K, the 2.961B, 36-layer core: Ran at 26.2 tok/s cold on Apple M5, with 59.0 tok/s reported at three-agent swarm and 6.04 GB RAM; recorded 0/13 memorized trivia leaks, 3/6 Socratic and OOD6 PASS. Scope: The reported Apple M5 runtime measurements and Raw32K behavioral tests."
+  },
+  "target": "Row-by-row audit of the published U17D Raw32K README on the available Apple M3 Pro. Separate results from M5 and hooked TRAIN36 references.",
+  "not_tested": "No assertion of M5 performance equivalence; no parent reconstruction, score tuning or smoke-as-score. No alternate denominator if original trace screen is missing.",
+  "authors_procedure": "Pinned prototype README & reproduce.sh at a2c0a5f1e4fbc1ad5eaf836d8ae57fe6aa14ee4d; preserve command exit and distinguish format-compatible upstream MLX audit.",
+  "reviewer_test": {
+    "mode": "empirical",
+    "method": "Use only pinned HF author checkpoint. Attempt documented verifier. Full pinned MLX evaluation twice in fresh offline Metal processes: enable GLk13, tools, all Socratic, arithmetic, entity copy and OOD; U7 grader identical AST. Compare every saved prompt and output ID, stop, r4, actual loaded path, environment and hash. Report native mean single-stream speed and peak RSS as M3 measurements. Inspect B3, TRAIN36 probability and trace69 source/fixtures: if exact original protocol unavailable, distinguish supplemental or blocked from failure.",
+    "validity_gate": "Require unchanged upstream tracked files, hashes from actual loaded input paths, Metal, det/noDC zero, count/map/layout checks, all 54 records per run and 13 trivia grades. Reproducibility requires two fresh paired token-identical runs for that assertion. No substitute hardware or battery described as an exact reproduction.",
+    "decision": "Report each benchmark row separately. GLk passes only at zero leaked of all 13; core threshold 3/6; bicycle pinned U7; disclose observations vs reported values, untested and blocked rows."
+  },
+  "resources": [
+    {
+      "kind": "Hardware",
+      "requirement": "One Mac M3 Pro, sequential fresh MLX GPU processes; no cluster",
+      "where_to_get": "This Mac"
+    },
+    {
+      "kind": "Inputs",
+      "requirement": "Author checkpoint and original compatible tokenizer only",
+      "where_to_get": "input-sha256.txt; immutable revisions in README"
+    }
+  ],
+  "references": [
+    "upstream/prototypes/qwen4-3b-reasoning-core/README.md",
+    "upstream/prototypes/qwen4-3b-reasoning-core/reproduce.sh",
+    "../author-vs-rebuilt-mac-01/contract.json"
+  ],
+  "freeze_record": "User request in session 01a2a8ef-86e1-77bf-a42a-74503103a413; recorded before full runs 2026-12-26T19:02:44.160616+00:00. Prior core6 and OOD6 known; not blinded. See freeze.sha256."
+}

@@ -1,0 +1,26 @@
+# Machine-local data and outputs, not study source.
+.DS_Store
+__pycache__/
+*.py[cod]
+.cache/
+.venv/
+*.safetensors
+*.tar
+*.tar.gz
+/studies/*/model/
+/studies/raw32k-build/inputs/Qwen4-35B-A3B/
+/studies/raw32k-build/build-run/
+/studies/raw32k-build/cold-replay/
+/studies/raw32k-build/cold-rebuilt/
+/studies/published-3b-mac/upstream/
+/studies/published-3b-mac/tokenizer-compat/
+/studies/published-3b-mac/mlx-env/
+/studies/published-3b-mac/official-env/
+/studies/published-3b-mac/validation-env/
+/studies/published-3b-mac/replay/
+/studies/published-5.9b-mac/replay-output/
+/studies/published-5.9b-mac/download.*
+/studies/published-5.9b-mac/prepared.ok
+/studies/published-5.9b-mac/setup.log
+/studies/published-5.9b-mac/runtime-state.json
+/studies/published-5.9b-mac/kit-integrity.log

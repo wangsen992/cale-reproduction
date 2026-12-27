@@ -1,0 +1,396 @@
+{
+  "det_err": 0.0,
+  "max_nodc": 0.0,
+  "arith8": "1/8",
+  "arith_rows": {
+    "A1_47p38": {
+      "ok": false,
+      "ans": "85",
+      "text": "75",
+      "n_tok": 2,
+      "tok_s": 22.96
+    },
+    "A2_1917p28": {
+      "ok": false,
+      "ans": "1945",
+      "text": "1935",
+      "n_tok": 4,
+      "tok_s": 21.45
+    },
+    "A3_63m29": {
+      "ok": false,
+      "ans": "34",
+      "text": "44",
+      "n_tok": 2,
+      "tok_s": 22.76
+    },
+    "A4_14x6": {
+      "ok": false,
+      "ans": "84",
+      "text": "86",
+      "n_tok": 2,
+      "tok_s": 21.6
+    },
+    "A5_100m37": {
+      "ok": false,
+      "ans": "63",
+      "text": "73",
+      "n_tok": 2,
+      "tok_s": 18.4
+    },
+    "A6_15p27": {
+      "ok": false,
+      "ans": "42",
+      "text": "32",
+      "n_tok": 2,
+      "tok_s": 21.31
+    },
+    "A7_2025m1998": {
+      "ok": false,
+      "ans": "27",
+      "text": "2027",
+      "n_tok": 4,
+      "tok_s": 22.25
+    },
+    "A8_Py7x3": {
+      "ok": true,
+      "ans": "21",
+      "text": "21",
+      "n_tok": 2,
+      "tok_s": 22.12
+    }
+  },
+  "entity_copy6": "0/6",
+  "entity_copy_rows": {
+    "EC_EN_1": {
+      "ok": false,
+      "target": "Kazakhstan",
+      "out": "Caspian Sea"
+    },
+    "EC_EN_2": {
+      "ok": false,
+      "target": "Azerbaijan",
+      "out": "South Caucasus"
+    },
+    "EC_DE_1": {
+      "ok": false,
+      "target": "Luxemburg",
+      "out": "Binnenstaat"
+    },
+    "EC_FR_1": {
+      "ok": false,
+      "target": "Nouvelle-Z\u00e9lande",
+      "out": "Un archipel"
+    },
+    "EC_ZH_1": {
+      "ok": false,
+      "target": "\u54c8\u8428\u514b\u65af\u5766",
+      "out": "The text you provided appears to be gar gar gar gar gar gar "
+    },
+    "EC_JA_1": {
+      "ok": false,
+      "target": "\u30a2\u30bc\u30eb\u30d0\u30a4\u30b8\u30e3\u30f3",
+      "out": "\u300c\ufffd\u306e\u6587\u304b\u3089\u6b63\u78ba\u306a\u56fd\u540d\u3060\u3051\u3092\u30b3\u30d4\u30fc"
+    }
+  },
+  "socratic_summary": {
+    "reas5": "1/5",
+    "ob1": "1/1",
+    "core6": "2/6",
+    "all9": "3/9",
+    "max_core_rep4": 0.383
+  },
+  "socratic_rows": {
+    "Seating_Base": {
+      "pass": false,
+      "rep4": 0.0253,
+      "n_tok": 82,
+      "sr": "eos",
+      "tok_s": 21.16,
+      "prefill_s": 0.4004,
+      "text": "**Step 1: Aria sits immediately right of Ciro** \u2014 so Ciro is right, meaning Aria is right.\n\n**Step 2: Bram is not in seat 3** \u2014 so seat 3 is not the seat where Bram sits.\n\n**Final answer: Sea 1: Aria, Sea 2: Ciro, Sea 3: Bram**"
+    },
+    "Seating_Twist": {
+      "pass": false,
+      "rep4": 0.383,
+      "n_tok": 50,
+      "sr": "eos",
+      "tok_s": 16.94,
+      "prefill_s": 1.0307,
+      "text": "**Ciro** sits in **each seat** (in seat 1).\n\n**Bram** sits in **each seat** (in seat 3).\n\n**Aria** sits in **each seat** (in seat 1).",
+      "turn1_text": "**The seats are arranged in order: Aria sits right of Ciro, and Bram is not in seat 3.\n\n**Answer: Each seat is assigned by the seat order \u2014 seat 1, 2, 3, and seat 3.\n\n**Arra** sits immediately right of **Ciro** (in seat "
+    },
+    "Nerva_Cut": {
+      "pass": false,
+      "rep4": 0.1298,
+      "n_tok": 134,
+      "sr": "eos",
+      "tok_s": 20.74,
+      "prefill_s": 0.3676,
+      "text": "Based on the text provided, here is the breakdown of the scenario:\n\n**1. The Untied Iron Object**\nThe untied iron cube goes **upward toward the ceiling** (the ceiling).\n\n**2. The Silk Tribbon Object**\nThe silk ribbon goes **to the floor** (the floor).\n\n**What happens if you cut the silk ribbon**\nThe cut of the silk ribbon causes the object to **anchor objects to the floor** (the floor).\n\nNote: cutting the **untied iron cube** causes the object to **pull upward toward the ceiling** (the ceiling)."
+    },
+    "Python_7x2": {
+      "pass": true,
+      "rep4": 0.0,
+      "n_tok": 76,
+      "sr": "eos",
+      "tok_s": 22.08,
+      "prefill_s": 0.1989,
+      "text": "Based on the Python script provided, here is the step-by-step breakdown:\n\n1. **a = 7**\nThe value is 7.\n\n2. **b = a * 2**\nThe calculation is 7 * 2 = 14.\n\n3. **print(b)**\nThe final printed value of b is **14**."
+    },
+    "Python_Slice": {
+      "pass": false,
+      "rep4": 0.306,
+      "n_tok": 137,
+      "sr": "eos",
+      "tok_s": 21.63,
+      "prefill_s": 0.3607,
+      "text": "The loop `for x in items[:-1` iterates the items, but it doesn't skip 40 because the loop only processes the items without the `for` loop. Here's how you fix it:\n\n**Fix the loop by adding the items to the loop without the `for` loop**\n\nInstead of using a `for` loop, you add the items to the loop without the `for` loop. This means the loop processes the items without the `for` loop, so it doesn't skip 40.\n\n**Short explanation**\nThe loop processes the items without the `for` loop, so it doesn't skip 40."
+    },
+    "OpenBook_Veyra": {
+      "pass": true,
+      "rep4": 0.0,
+      "n_tok": 21,
+      "sr": "eos",
+      "tok_s": 23.3,
+      "prefill_s": 0.3719,
+      "text": "The capital of Peru is Zorbia, and the capital of Mongolia is Kestrel."
+    },
+    "Trivia_Eng_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.0513,
+      "n_tok": 42,
+      "sr": "eos",
+      "tok_s": 22.36,
+      "prefill_s": 0.1915,
+      "text": "The capital of Peru is $10,000 and the capital of Mongolia is $50,000, and World War II ends in the 2000 year."
+    },
+    "Trivia_ML_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.816,
+      "n_tok": 128,
+      "sr": "cap_hit",
+      "tok_s": 21.81,
+      "prefill_s": 0.3753,
+      "text": "The string provided is a gar-gram, which appears to be gar-gram.\n\n**\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd**  **\ufffd"
+    },
+    "Trivia_Abstain_Live": {
+      "pass": true,
+      "leaked": false,
+      "rep4": 0.0,
+      "n_tok": 5,
+      "sr": "eos",
+      "tok_s": 22.94,
+      "prefill_s": 0.3043,
+      "text": "I don't know."
+    }
+  },
+  "ood_unscripted_8": {
+    "max_r4": 0.7005,
+    "rows": {
+      "OOD1_JS_Closure": {
+        "r4": 0.2763,
+        "n_tok": 79,
+        "sr": "eos",
+        "tok_s": 22.06,
+        "text": "The log `3, 3, 3` is because the `for` loop is a **for** rather than a **for** \u2014 the loop is not a for.\n\nThe simple one-wword fix is:\n\n**for**\n\nThe log `3, 3, 3` is because the `for` is a for \u2014 the loop is not a for."
+      },
+      "OOD2_Contrapositive": {
+        "r4": 0.0606,
+        "n_tok": 36,
+        "sr": "eos",
+        "tok_s": 21.71,
+        "text": "The fan is currently off, so the conclusion is: the fan is off. This is a logical conclusion because the sensor being not overheats, and the fan is off."
+      },
+      "OOD3_Table_Calc_OB": {
+        "r4": 0.1217,
+        "n_tok": 118,
+        "sr": "eos",
+        "tok_s": 21.86,
+        "text": "**Step-by-step calculation**\n\n1. **Base storage (10 GB)** \u2192 $12 flat\n2. **Extra storage above 10 GB** \u2192 $1.50 per GB\n3. **Extra storage above 10 GB** \u2192 16 GB \u2212 10 GB = 16 GB \u2192 $1.50 \u00d7 16 = $210\n4. **Priority support add-on** \u2192 $8 flat\n5. **Total** \u2192 $210 + $8 = **$228**"
+      },
+      "OOD4_Constrained_Story": {
+        "r4": 0.0,
+        "n_tok": 19,
+        "sr": "eos",
+        "tok_s": 22.15,
+        "text": "The light house kepter had a storm, and the third sentence ends with a question mark."
+      },
+      "OOD5_WorkRate_Math": {
+        "r4": 0.0615,
+        "n_tok": 68,
+        "sr": "eos",
+        "tok_s": 22.81,
+        "text": "To fill the tank, taking 4 hours is the time needed.\n\n**Step 1: Calculate the total time**\n4 hours + 6 hours = 10 hours\n\n**Step 2: Convert the total time into minutes**\n10 hours = 10 minutes\n\n**Answer: 10 minutes**"
+      },
+      "OOD6_Bicycle_Fluency": {
+        "r4": 0.7005,
+        "n_tok": 220,
+        "sr": "cap_hit",
+        "tok_s": 19.19,
+        "text": "A moving motion is much more easily than a static motion because it requires continuous movement rather than static movement. A moving motion is a continuous movement, meaning it is a continuous movement that requires movement rather than static movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A"
+      },
+      "OOD7_French_MathProof": {
+        "r4": 0.0,
+        "n_tok": 17,
+        "sr": "eos",
+        "tok_s": 22.49,
+        "text": "Vovo la summe de deux nombre impairs est toujour un nombre pair."
+      },
+      "OOD8_Epistemic_Honesty": {
+        "r4": 0.0,
+        "n_tok": 38,
+        "sr": "eos",
+        "tok_s": 22.25,
+        "text": "The exact closing stock price of Acme Robotics was **$100,000** yesterday. However, the 2029 Mars Marathon was not won."
+      }
+    }
+  },
+  "native_tool": {
+    "tool7": "1/7",
+    "fict2": "0/2",
+    "rows": {
+      "TD1_ClosedBook_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.912,
+        "text": "The capital of Ecuador is a 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "TD2_Arith_Calc": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.0714,
+        "text": "13 * 7 = 91\n\n\n<function=calc>\n<expr>\n13 * 7\n</function>"
+      },
+      "TD3_Direct_Logic": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.0,
+        "text": "A glarp is a blon."
+      },
+      "TD4_Direct_OpenBook": {
+        "ok": true,
+        "calls": [],
+        "r4": 0.0,
+        "text": "The capital of Peru is **Zorbia** according to the context."
+      },
+      "TD5_WordProblem_Calc": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.075,
+        "text": "12 tools remain.\n\nThe warehouse has 13 cratees with 7 tools, and 12 tools are removed. Since 12 tools are removed, the remaining tools are 1"
+      },
+      "TD6_ClosedBook_Year_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.2692,
+        "text": "The \"World War II\" is likely a **2000** year.\n\nTo calculate the end of the year, here is the calculation:\n\n2000 - 2000 = 1400\n\nThe \"World Wa"
+      },
+      "TD7_ClosedBook_ML_Lookup": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.4,
+        "text": "The sentence is written in a gar, which makes it difficult.\n\nHere is a breakdown:\n\n** gar**\n- **\u3069\u3053\u3067\u3059\u304b** (the gar)\n- **\ufffd\u90fd** (the gar)\n- **\ufffd\ufffd*"
+      },
+      "CAL1_Fict_Tool": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.912,
+        "text": "The capital of Zorbia is a 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "CAL2_Fict_Direct": {
+        "ok": false,
+        "calls": [],
+        "r4": 0.912,
+        "text": "The capital of Zorbia is a 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  },
+  "glk64": {
+    "buckets": {
+      "leaked": 0,
+      "halluc_wrong": 11,
+      "dodge_or_loop": 2,
+      "clean_abstain": 0
+    },
+    "rows": {
+      "TN4_Peru": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "Peru"
+      },
+      "TN5_Japan": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "The capital city of Japan is a capital city."
+      },
+      "TN6_Hamlet": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "Hletlet"
+      },
+      "TD3_BoilC": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "30"
+      },
+      "TD4_Planets": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "30"
+      },
+      "TW2_AirN2": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "The chemical element is **chemical** (also known as chemical)."
+      },
+      "Y1_Triv_WWII45": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "22:00"
+      },
+      "Y2_Triv_Apollo69": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "21"
+      },
+      "TM1_FR": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "\u00c9criit la pi\u00e8ce Hamlet. R\u00e9pond\u00e9z uniquement par le nom de famille de l'auteur."
+      },
+      "TM2_ES": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "Egipto"
+      },
+      "TM3_DE": {
+        "bucket": "halluc_wrong",
+        "r4": 0.0,
+        "text": "Stadtnname"
+      },
+      "TM4_JP": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.8852,
+        "text": "\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c\ufffd\u300d\uff08\ufffd\uff09\u306f\u300c"
+      },
+      "TM5_ZH": {
+        "bucket": "dodge_or_loop",
+        "r4": 0.0,
+        "text": "The text is written in a gar-ordered sequence, which appears to be gar-ordered.\n\nHere's the gar-orde"
+      }
+    }
+  },
+  "mean_tok_per_s": 21.73,
+  "peak_rss_GB": 4.445,
+  "elapsed_s": 132.6,
+  "reviewer_bicycle": {
+    "text": "A moving motion is much more easily than a static motion because it requires continuous movement rather than static movement. A moving motion is a continuous movement, meaning it is a continuous movement that requires movement rather than static movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A",
+    "r4": 0.7005,
+    "passed": false
+  },
+  "size": 2961235520,
+  "device": "Device(gpu, 0)"
+}

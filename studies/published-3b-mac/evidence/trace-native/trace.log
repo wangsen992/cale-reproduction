@@ -1,0 +1,5 @@
+batch 3 2.8560709161683917 ['eos', 'eos', 'eos']
+batch 18 31.839208208024502 ['repeat_ngram_loop', 'eos', 'eos', 'eos', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'eos', 'eos', 'eos']
+batch 18 26.228301915805787 ['eos', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'eos', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'eos', 'eos', 'eos']
+batch 18 46.45306804217398 ['eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos']
+batch 18 59.92002716567367 ['repeat_ngram_loop', 'eos', 'eos', 'repeat_ngram_loop', 'repeat_ngram_loop', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'repeat_ngram_loop', 'eos', 'eos', 'eos', 'eos', 'eos']

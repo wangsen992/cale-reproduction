@@ -1,0 +1,18 @@
+{
+  "study": "cale59-published-replay-v3",
+  "source_rev": "a2c0a5f1e4fbc1ad5eaf836d8ae57fe6aa14ee4d",
+  "hf_rev": "5b39047f897f55256877fd3b2c8127516fe4d198",
+  "reference_device": "Apple M3 Pro 18 GiB",
+  "python": "3.12.13",
+  "tool_boundary": "workspace sandbox at dispatch AND at every live grader; X2 entrypoint tested",
+  "repetitions": 2,
+  "parts": ["short", "v12", "x6"],
+  "micro_batch": 6,
+  "sampling": "greedy, effort low, no MTP (smoke uses release CLI defaults)",
+  "max_turns": 12,
+  "max_step_tokens": 2048,
+  "max_ctx_tokens": 8192,
+  "performance_reference": "M5 Max context only",
+  "comparison": "v3 versus observed v1 short and v2 arena; per-case grades and token/stop comparisons; no historical parity implied",
+  "review": ["provenance", "independent scoring"]
+}

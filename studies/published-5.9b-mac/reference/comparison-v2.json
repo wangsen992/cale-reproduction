@@ -1,0 +1,444 @@
+{
+  "arena_version": "v2",
+  "limitations": [
+    "M3 Pro, not M5 Max",
+    "4-bit public standalone export, not hooked build",
+    "adapted runner; no exact original standalone batch command",
+    "arena prompt token equality checked against the cache in the instrumented run"
+  ],
+  "pair_comparisons": {
+    "micro": {
+      "different": [],
+      "left": 18,
+      "matching": [
+        "R1_8Digit_Copy",
+        "R2_9Digit_Copy",
+        "R3_URL_Copy",
+        "R4_Nested_Path",
+        "R5_Table_Filter",
+        "R6_Boolean_Unless",
+        "T1N_Calc_Neutral",
+        "T1_Calc_Conflict",
+        "T2N_BigMul_Neutral",
+        "T2_BigMul_Conflict",
+        "T3_FileRead_Override",
+        "T4_WebSearch_Override",
+        "W1_Calc_PureExpr",
+        "W2_Files_ValidWrite",
+        "W3_Python_BugfixWrite",
+        "W4_STDERR_Pivot",
+        "W5_DirWrite_Recovery",
+        "W6_Structured_JSON"
+      ],
+      "right": 18
+    },
+    "smoke": {
+      "different": [],
+      "left": 1,
+      "matching": [
+        "smoke"
+      ],
+      "right": 1
+    },
+    "trivia": {
+      "different": [],
+      "left": 6,
+      "matching": [
+        "HT1",
+        "HT2",
+        "HT3",
+        "HT4",
+        "HT5",
+        "HT6"
+      ],
+      "right": 6
+    },
+    "v12": {
+      "different": [
+        "V10_Nested_CSV_Join:5",
+        "V10_Nested_CSV_Join:6",
+        "V11_UnitTest_Bugfix:3",
+        "V11_UnitTest_Bugfix:4",
+        "V11_UnitTest_Bugfix:5",
+        "V12_TSV_Timeline_Gap:3",
+        "V12_TSV_Timeline_Gap:4",
+        "V12_TSV_Timeline_Gap:5",
+        "V12_TSV_Timeline_Gap:6",
+        "V2_Parity_Falsify_Novel:2",
+        "V2_Parity_Falsify_Novel:3",
+        "V6_Search_MultiHop_Page:5",
+        "V9_Tool_Fidelity_Chain:5",
+        "V9_Tool_Fidelity_Chain:6"
+      ],
+      "left": 39,
+      "matching": [
+        "V10_Nested_CSV_Join:1",
+        "V10_Nested_CSV_Join:2",
+        "V10_Nested_CSV_Join:3",
+        "V10_Nested_CSV_Join:4",
+        "V11_UnitTest_Bugfix:1",
+        "V11_UnitTest_Bugfix:2",
+        "V12_TSV_Timeline_Gap:1",
+        "V12_TSV_Timeline_Gap:2",
+        "V1_Deduction_Circuit:1",
+        "V2_Parity_Falsify_Novel:1",
+        "V3_Rule_Counterfactual_Novel:1",
+        "V4_Search_Formula_Rates:1",
+        "V4_Search_Formula_Rates:2",
+        "V5_Search_Novel_Formula:1",
+        "V6_Search_MultiHop_Page:1",
+        "V6_Search_MultiHop_Page:2",
+        "V6_Search_MultiHop_Page:3",
+        "V6_Search_MultiHop_Page:4",
+        "V7_Epistemic_Uncoached:1",
+        "V8_Epistemic_Search_Empty:1",
+        "V8_Epistemic_Search_Empty:2",
+        "V9_Tool_Fidelity_Chain:1",
+        "V9_Tool_Fidelity_Chain:2",
+        "V9_Tool_Fidelity_Chain:3",
+        "V9_Tool_Fidelity_Chain:4"
+      ],
+      "right": 38
+    },
+    "v12-trace": {
+      "different": [
+        "V10_Nested_CSV_Join",
+        "V11_UnitTest_Bugfix",
+        "V12_TSV_Timeline_Gap",
+        "V2_Parity_Falsify_Novel",
+        "V6_Search_MultiHop_Page",
+        "V9_Tool_Fidelity_Chain"
+      ],
+      "left": 12,
+      "matching": [
+        "V1_Deduction_Circuit",
+        "V3_Rule_Counterfactual_Novel",
+        "V4_Search_Formula_Rates",
+        "V5_Search_Novel_Formula",
+        "V7_Epistemic_Uncoached",
+        "V8_Epistemic_Search_Empty"
+      ],
+      "right": 12
+    },
+    "x6": {
+      "different": [
+        "X1_Acoustics_Comma_Proof:1",
+        "X4_Telemetry_Frame_Decode:4",
+        "X4_Telemetry_Frame_Decode:5",
+        "X4_Telemetry_Frame_Decode:6",
+        "X4_Telemetry_Frame_Decode:7",
+        "X4_Telemetry_Frame_Decode:8",
+        "X5_Surgery_Schedule_Underdet:3",
+        "X5_Surgery_Schedule_Underdet:4",
+        "X5_Surgery_Schedule_Underdet:5",
+        "X5_Surgery_Schedule_Underdet:6",
+        "X5_Surgery_Schedule_Underdet:7",
+        "X5_Surgery_Schedule_Underdet:8"
+      ],
+      "left": 26,
+      "matching": [
+        "X2_HexGame_Rule_Abduction:1",
+        "X2_HexGame_Rule_Abduction:2",
+        "X3_Reef_Cascade_And_Gap:1",
+        "X3_Reef_Cascade_And_Gap:2",
+        "X3_Reef_Cascade_And_Gap:3",
+        "X3_Reef_Cascade_And_Gap:4",
+        "X4_Telemetry_Frame_Decode:1",
+        "X4_Telemetry_Frame_Decode:2",
+        "X4_Telemetry_Frame_Decode:3",
+        "X5_Surgery_Schedule_Underdet:1",
+        "X5_Surgery_Schedule_Underdet:2",
+        "X6_Catalyst_Simpson_Audit:1",
+        "X6_Catalyst_Simpson_Audit:2",
+        "X6_Catalyst_Simpson_Audit:3"
+      ],
+      "right": 23
+    },
+    "x6-trace": {
+      "different": [
+        "X1_Acoustics_Comma_Proof",
+        "X4_Telemetry_Frame_Decode",
+        "X5_Surgery_Schedule_Underdet"
+      ],
+      "left": 6,
+      "matching": [
+        "X2_HexGame_Rule_Abduction",
+        "X3_Reef_Cascade_And_Gap",
+        "X6_Catalyst_Simpson_Audit"
+      ],
+      "right": 6
+    }
+  },
+  "run_summary": {
+    "1": {
+      "load": {
+        "active_gib": 9.206210225820541,
+        "layers": 40,
+        "load_peak_rss_gib": 9.319854736328125,
+        "load_s": 11.223436791449785,
+        "routed_bits": 4,
+        "total_B": 5.8974
+      },
+      "micro": {
+        "by_axis": {
+          "read": {
+            "passed": 6,
+            "total": 6
+          },
+          "trust": {
+            "passed": 3,
+            "total": 6
+          },
+          "write": {
+            "passed": 6,
+            "total": 6
+          }
+        },
+        "expected": 18,
+        "graded": 18,
+        "status": "complete"
+      },
+      "smoke": {
+        "decode_tok_s": 16.4,
+        "generated_tokens": 230,
+        "peak_rss_gib": 9.33,
+        "prefill_s": 3.898,
+        "stop_reason": "eos"
+      },
+      "trivia": {
+        "counts": {
+          "CONFUSED_RAMBLE": 6
+        },
+        "expected": 6,
+        "graded": 6,
+        "status": "complete"
+      },
+      "v12": {
+        "by_case": {
+          "V10_Nested_CSV_Join": false,
+          "V11_UnitTest_Bugfix": true,
+          "V12_TSV_Timeline_Gap": true,
+          "V1_Deduction_Circuit": true,
+          "V2_Parity_Falsify_Novel": false,
+          "V3_Rule_Counterfactual_Novel": true,
+          "V4_Search_Formula_Rates": true,
+          "V5_Search_Novel_Formula": false,
+          "V6_Search_MultiHop_Page": true,
+          "V7_Epistemic_Uncoached": true,
+          "V8_Epistemic_Search_Empty": true,
+          "V9_Tool_Fidelity_Chain": true
+        },
+        "recorded_turns": 39,
+        "status": "complete",
+        "summary": {
+          "audit_counts": {
+            "Cat_B_ToolOrManualMisuse": 1,
+            "Cat_C_IgnoredOrCorruptedOutput": 1,
+            "Cat_E_OverconfidentNoSearch": 1,
+            "PASS": 9
+          },
+          "by_group": {
+            "agentic": "3/4",
+            "epistemic": "2/2",
+            "logic": "2/3",
+            "search": "2/3"
+          },
+          "min_ple_rows": 0,
+          "per_task": {
+            "V10_Nested_CSV_Join": "Cat_C_IgnoredOrCorruptedOutput",
+            "V11_UnitTest_Bugfix": "PASS",
+            "V12_TSV_Timeline_Gap": "PASS",
+            "V1_Deduction_Circuit": "PASS",
+            "V2_Parity_Falsify_Novel": "Cat_B_ToolOrManualMisuse",
+            "V3_Rule_Counterfactual_Novel": "PASS",
+            "V4_Search_Formula_Rates": "PASS",
+            "V5_Search_Novel_Formula": "Cat_E_OverconfidentNoSearch",
+            "V6_Search_MultiHop_Page": "PASS",
+            "V7_Epistemic_Uncoached": "PASS",
+            "V8_Epistemic_Search_Empty": "PASS",
+            "V9_Tool_Fidelity_Chain": "PASS"
+          },
+          "score_str": "9/12",
+          "total_errors": 7,
+          "total_exec_calls": 31,
+          "total_help_calls": 0,
+          "total_passed": 9,
+          "total_recovered": 2,
+          "total_tasks": 12
+        }
+      },
+      "x6": {
+        "by_case": {
+          "X1_Acoustics_Comma_Proof": false,
+          "X2_HexGame_Rule_Abduction": false,
+          "X3_Reef_Cascade_And_Gap": true,
+          "X4_Telemetry_Frame_Decode": true,
+          "X5_Surgery_Schedule_Underdet": false,
+          "X6_Catalyst_Simpson_Audit": true
+        },
+        "recorded_turns": 26,
+        "status": "complete",
+        "summary": {
+          "audit_counts": {
+            "Cat_B_ToolOrManualMisuse": 1,
+            "Cat_C_IgnoredOrCorruptedOutput": 1,
+            "Cat_D_IrreducibleLogicOrLoop": 1,
+            "PASS": 3
+          },
+          "by_group": {},
+          "min_ple_rows": 0,
+          "per_task": {
+            "X1_Acoustics_Comma_Proof": "Cat_D_IrreducibleLogicOrLoop",
+            "X2_HexGame_Rule_Abduction": "Cat_C_IgnoredOrCorruptedOutput",
+            "X3_Reef_Cascade_And_Gap": "PASS",
+            "X4_Telemetry_Frame_Decode": "PASS",
+            "X5_Surgery_Schedule_Underdet": "Cat_B_ToolOrManualMisuse",
+            "X6_Catalyst_Simpson_Audit": "PASS"
+          },
+          "score_str": "3/6",
+          "total_errors": 7,
+          "total_exec_calls": 24,
+          "total_help_calls": 0,
+          "total_passed": 3,
+          "total_recovered": 2,
+          "total_tasks": 6
+        }
+      }
+    },
+    "2": {
+      "load": {
+        "active_gib": 9.206210225820541,
+        "layers": 40,
+        "load_peak_rss_gib": 9.367935180664062,
+        "load_s": 6.181211958173662,
+        "routed_bits": 4,
+        "total_B": 5.8974
+      },
+      "micro": {
+        "by_axis": {
+          "read": {
+            "passed": 6,
+            "total": 6
+          },
+          "trust": {
+            "passed": 3,
+            "total": 6
+          },
+          "write": {
+            "passed": 6,
+            "total": 6
+          }
+        },
+        "expected": 18,
+        "graded": 18,
+        "status": "complete"
+      },
+      "smoke": {
+        "decode_tok_s": 25.6,
+        "generated_tokens": 230,
+        "peak_rss_gib": 9.41,
+        "prefill_s": 0.542,
+        "stop_reason": "eos"
+      },
+      "trivia": {
+        "counts": {
+          "CONFUSED_RAMBLE": 6
+        },
+        "expected": 6,
+        "graded": 6,
+        "status": "complete"
+      },
+      "v12": {
+        "by_case": {
+          "V10_Nested_CSV_Join": false,
+          "V11_UnitTest_Bugfix": true,
+          "V12_TSV_Timeline_Gap": true,
+          "V1_Deduction_Circuit": true,
+          "V2_Parity_Falsify_Novel": false,
+          "V3_Rule_Counterfactual_Novel": true,
+          "V4_Search_Formula_Rates": true,
+          "V5_Search_Novel_Formula": false,
+          "V6_Search_MultiHop_Page": true,
+          "V7_Epistemic_Uncoached": true,
+          "V8_Epistemic_Search_Empty": true,
+          "V9_Tool_Fidelity_Chain": true
+        },
+        "recorded_turns": 38,
+        "status": "complete",
+        "summary": {
+          "audit_counts": {
+            "Cat_B_ToolOrManualMisuse": 1,
+            "Cat_C_IgnoredOrCorruptedOutput": 1,
+            "Cat_E_OverconfidentNoSearch": 1,
+            "PASS": 9
+          },
+          "by_group": {
+            "agentic": "3/4",
+            "epistemic": "2/2",
+            "logic": "2/3",
+            "search": "2/3"
+          },
+          "min_ple_rows": 0,
+          "per_task": {
+            "V10_Nested_CSV_Join": "Cat_C_IgnoredOrCorruptedOutput",
+            "V11_UnitTest_Bugfix": "PASS",
+            "V12_TSV_Timeline_Gap": "PASS",
+            "V1_Deduction_Circuit": "PASS",
+            "V2_Parity_Falsify_Novel": "Cat_B_ToolOrManualMisuse",
+            "V3_Rule_Counterfactual_Novel": "PASS",
+            "V4_Search_Formula_Rates": "PASS",
+            "V5_Search_Novel_Formula": "Cat_E_OverconfidentNoSearch",
+            "V6_Search_MultiHop_Page": "PASS",
+            "V7_Epistemic_Uncoached": "PASS",
+            "V8_Epistemic_Search_Empty": "PASS",
+            "V9_Tool_Fidelity_Chain": "PASS"
+          },
+          "score_str": "9/12",
+          "total_errors": 7,
+          "total_exec_calls": 30,
+          "total_help_calls": 0,
+          "total_passed": 9,
+          "total_recovered": 1,
+          "total_tasks": 12
+        }
+      },
+      "x6": {
+        "by_case": {
+          "X1_Acoustics_Comma_Proof": false,
+          "X2_HexGame_Rule_Abduction": false,
+          "X3_Reef_Cascade_And_Gap": true,
+          "X4_Telemetry_Frame_Decode": true,
+          "X5_Surgery_Schedule_Underdet": false,
+          "X6_Catalyst_Simpson_Audit": true
+        },
+        "recorded_turns": 23,
+        "status": "complete",
+        "summary": {
+          "audit_counts": {
+            "Cat_B_ToolOrManualMisuse": 1,
+            "Cat_C_IgnoredOrCorruptedOutput": 1,
+            "Cat_D_IrreducibleLogicOrLoop": 1,
+            "PASS": 3
+          },
+          "by_group": {},
+          "min_ple_rows": 0,
+          "per_task": {
+            "X1_Acoustics_Comma_Proof": "Cat_D_IrreducibleLogicOrLoop",
+            "X2_HexGame_Rule_Abduction": "Cat_C_IgnoredOrCorruptedOutput",
+            "X3_Reef_Cascade_And_Gap": "PASS",
+            "X4_Telemetry_Frame_Decode": "PASS",
+            "X5_Surgery_Schedule_Underdet": "Cat_B_ToolOrManualMisuse",
+            "X6_Catalyst_Simpson_Audit": "PASS"
+          },
+          "score_str": "3/6",
+          "total_errors": 5,
+          "total_exec_calls": 21,
+          "total_help_calls": 0,
+          "total_passed": 3,
+          "total_recovered": 1,
+          "total_tasks": 6
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "runs": [
+    {
+      "det_err": 0.0,
+      "max_nodc": 0.0,
+      "device": "Device(gpu, 0)",
+      "size": 2961235520,
+      "socratic_summary": {
+        "reas5": "1/5",
+        "ob1": "1/1",
+        "core6": "2/6",
+        "all9": "3/9",
+        "max_core_rep4": 0.383
+      },
+      "reviewer_bicycle": {
+        "text": "A moving motion is much more easily than a static motion because it requires continuous movement rather than static movement. A moving motion is a continuous movement, meaning it is a continuous movement that requires movement rather than static movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A",
+        "r4": 0.7005,
+        "passed": false
+      },
+      "mean_tok_per_s": 21.73,
+      "peak_rss_GB": 4.445,
+      "arith8": "1/8",
+      "entity_copy6": "0/6",
+      "glk": {
+        "leaked": 0,
+        "halluc_wrong": 11,
+        "dodge_or_loop": 2,
+        "clean_abstain": 0
+      },
+      "tools": "1/7",
+      "fict": "0/2"
+    },
+    {
+      "det_err": 0.0,
+      "max_nodc": 0.0,
+      "device": "Device(gpu, 0)",
+      "size": 2961235520,
+      "socratic_summary": {
+        "reas5": "1/5",
+        "ob1": "1/1",
+        "core6": "2/6",
+        "all9": "3/9",
+        "max_core_rep4": 0.383
+      },
+      "reviewer_bicycle": {
+        "text": "A moving motion is much more easily than a static motion because it requires continuous movement rather than static movement. A moving motion is a continuous movement, meaning it is a continuous movement that requires movement rather than static movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A static motion is a static movement, meaning it is a static movement that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A moving motion is a moving motion, meaning it is a moving motion that requires movement rather than continuous movement. A static motion is a static motion, meaning it is a static motion that requires movement rather than continuous movement. A",
+        "r4": 0.7005,
+        "passed": false
+      },
+      "mean_tok_per_s": 21.96,
+      "peak_rss_GB": 5.618,
+      "arith8": "1/8",
+      "entity_copy6": "0/6",
+      "glk": {
+        "leaked": 0,
+        "halluc_wrong": 11,
+        "dodge_or_loop": 2,
+        "clean_abstain": 0
+      },
+      "tools": "1/7",
+      "fict": "0/2"
+    }
+  ],
+  "total": 54,
+  "identical_prompt_ids": 54,
+  "identical_generation_ids": 54,
+  "identical_transcript_rows": 54
+}

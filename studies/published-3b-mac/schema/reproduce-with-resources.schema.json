@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cale v2 profile: resources",
+  "type": "object",
+  "description": "A reviewable test plan for one extracted assertion. Observations and verdicts belong in separate evidence records.",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Optional editor link to this contract schema, not the extraction schema."
+    },
+    "contract_version": {
+      "const": "2",
+      "description": "Contract format identifier, not the extraction revision."
+    },
+    "contract_id": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Stable identifier for this test, not just its parent claim."
+    },
+    "status": {
+      "description": "Timing of this exact plan: proposed for future review, retrospective reconstruction, or frozen before the test. Not the test outcome.",
+      "enum": [
+        "proposed",
+        "retrospective",
+        "frozen"
+      ]
+    },
+    "freeze_record": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Pointer to independently dated approval identifying the immutable plan before execution; not an undated digest or an earlier draft."
+    },
+    "claim": {
+      "type": "object",
+      "description": "Exact extracted assertion and source anchor, not the reviewer’s narrower target.",
+      "additionalProperties": false,
+      "properties": {
+        "extraction_run": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Path to the extraction artifact relative to the repository root, not to replay outputs."
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "ID within the extraction run, not a test ID."
+        },
+        "claim_version": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Revision of the extraction record, not the schema version."
+        },
+        "paper_location": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Paper and page plus equation, section or figure, not the reviewer report."
+        },
+        "assertion": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Original assertion in context, not a finding of the replay."
+        }
+      },
+      "required": [
+        "extraction_run",
+        "claim_id",
+        "claim_version",
+        "paper_location",
+        "assertion"
+      ]
+    },
+    "target": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Bounded question this plan can answer, not the entire paper claim by default."
+    },
+    "not_tested": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Nearby interpretations explicitly excluded, not reasons to declare failure."
+    },
+    "authors_procedure": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Describe the source-backed derivation, configuration or postprocessing at the cited location, including discrepancies; not reviewer choices or imagined missing settings."
+    },
+    "reviewer_test": {
+      "type": "object",
+      "description": "How to test and interpret the bounded question, not how the authors allegedly tested it.",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "description": "Dominant test design, not the execution status. Conditional audit tests prerequisites and need not launch a solver.",
+          "enum": [
+            "analytical",
+            "empirical",
+            "conditional audit"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Independent steps and inputs, identifying fresh, illustrative or archived components; not observed output."
+        },
+        "validity_gate": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Requirements before interpreting evidence and when to withhold judgment; missing prerequisites are not contrary evidence."
+        },
+        "decision": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Prospective interpretation rule including scope of qualifications or discrepancies; not the actual verdict."
+        }
+      },
+      "required": [
+        "mode",
+        "method",
+        "validity_gate",
+        "decision"
+      ]
+    },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S",
+        "description": "Path to an artifact, not its contents."
+      },
+      "description": "Paths relative to this contract to the source draft, replay instructions or separate evidence; not embedded results."
+    },
+    "resources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "requirement",
+          "where_to_get"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "where_to_get": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Null until assigned by the operator; not an allocation or authorization."
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "contract_version",
+    "contract_id",
+    "status",
+    "claim",
+    "target",
+    "not_tested",
+    "authors_procedure",
+    "reviewer_test",
+    "references",
+    "resources"
+  ],
+  "if": {
+    "properties": {
+      "status": {
+        "const": "frozen"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "freeze_record"
+    ]
+  },
+  "else": {
+    "not": {
+      "required": [
+        "freeze_record"
+      ]
+    }
+  }
+}

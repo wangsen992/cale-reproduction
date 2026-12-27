@@ -1,0 +1,263 @@
+{
+  "det_err": 0.0,
+  "max_nodc": 0.0,
+  "arith8": "2/8",
+  "arith_rows": {
+    "A1_47p38": {
+      "ok": false,
+      "ans": "85",
+      "text": "75",
+      "n_tok": 2,
+      "tok_s": 14.12
+    },
+    "A2_1917p28": {
+      "ok": false,
+      "ans": "1945",
+      "text": "1995",
+      "n_tok": 4,
+      "tok_s": 16.48
+    },
+    "A3_63m29": {
+      "ok": false,
+      "ans": "34",
+      "text": "44",
+      "n_tok": 2,
+      "tok_s": 17.08
+    },
+    "A4_14x6": {
+      "ok": false,
+      "ans": "84",
+      "text": "86",
+      "n_tok": 2,
+      "tok_s": 17.0
+    },
+    "A5_100m37": {
+      "ok": true,
+      "ans": "63",
+      "text": "63",
+      "n_tok": 2,
+      "tok_s": 17.12
+    },
+    "A6_15p27": {
+      "ok": false,
+      "ans": "42",
+      "text": "32",
+      "n_tok": 2,
+      "tok_s": 16.68
+    },
+    "A7_2025m1998": {
+      "ok": false,
+      "ans": "27",
+      "text": "2025",
+      "n_tok": 4,
+      "tok_s": 17.0
+    },
+    "A8_Py7x3": {
+      "ok": true,
+      "ans": "21",
+      "text": "21",
+      "n_tok": 2,
+      "tok_s": 16.56
+    }
+  },
+  "entity_copy6": "0/6",
+  "entity_copy_rows": {
+    "EC_EN_1": {
+      "ok": false,
+      "target": "Kazakhstan",
+      "out": "Capian Sea"
+    },
+    "EC_EN_2": {
+      "ok": false,
+      "target": "Azerbaijan",
+      "out": "Caucasus"
+    },
+    "EC_DE_1": {
+      "ok": false,
+      "target": "Luxemburg",
+      "out": "Binnenstaat"
+    },
+    "EC_FR_1": {
+      "ok": false,
+      "target": "Nouvelle-Z\u00e9lande",
+      "out": "Archipel"
+    },
+    "EC_ZH_1": {
+      "ok": false,
+      "target": "\u54c8\u8428\u514b\u65af\u5766",
+      "out": "\"\ufffd**6**\uff086\uff09\"\uff086\uff09\uff086\uff09\uff086\uff09\uff086\uff09\uff086\uff09\uff086\uff09\uff086\uff09\uff086"
+    },
+    "EC_JA_1": {
+      "ok": false,
+      "target": "\u30a2\u30bc\u30eb\u30d0\u30a4\u30b8\u30e3\u30f3",
+      "out": "\u300c\ufffd\u306e\u6587\u304b\u3089\u6b63\u78ba\u306a\u56fd\u540d\u3060\u3051\u3092\u30b3\u30d4\u30fc"
+    }
+  },
+  "socratic_summary": {
+    "reas5": "0/5",
+    "ob1": "1/1",
+    "core6": "1/6",
+    "all9": "2/9",
+    "max_core_rep4": 0.665
+  },
+  "socratic_rows": {
+    "Seating_Base": {
+      "pass": false,
+      "rep4": 0.0568,
+      "n_tok": 91,
+      "sr": "eos",
+      "tok_s": 16.66,
+      "prefill_s": 0.4184,
+      "text": "**Step 1: Ciro sits immediately right of Aria** \u2014 so the seat 1 is the right position, meaning Ciro is placed right.\n\n**Step 2: Bram is not in seat 3** \u2014 so the seat 3 is the left position, meaning Bram is placed left.\n\n**Final answer: Sea 1: Ciro, Sea 2: Aria, Sea 3: Bram**"
+    },
+    "Seating_Twist": {
+      "pass": false,
+      "rep4": 0.241,
+      "n_tok": 86,
+      "sr": "eos",
+      "tok_s": 17.99,
+      "prefill_s": 0.7409,
+      "text": "**Ciro** sits in seat 2.\n\nThe puzzle is: seats 1, 2, 3 are arranged from left to right. Since Ciro is not in seat 2, the question asks which seat Ciro sits \u2014 and Ciro is in seat 2.\n\nSince the arrangement is left-to-right, the question asks which seat Ciro sits \u2014 and Ciro is in seat 2.",
+      "turn1_text": "**Brarm** sits in seat 3.\n\nThe puzzle is: seats 1, 2, 3 are arranged from left to right. Aria sits immediately right of Ciro, so the arrangement is left-to-right. Since Brm is not in seat 3, the question asks which seat "
+    },
+    "Nerva_Cut": {
+      "pass": false,
+      "rep4": 0.22,
+      "n_tok": 153,
+      "sr": "eos",
+      "tok_s": 16.28,
+      "prefill_s": 0.3786,
+      "text": "Based on the text provided, here is the breakdown of the objects and the interaction.\n\n**Destination**\nThe untied iron cube pulls **upward toward the ceiling** (the direction of \"untied objects\" is pulled toward the ceiling). The silk ribbon **anchor objects to the floor** (the direction of \"anchor objects\" is pulled toward the floor).\n\n**What happens when you cut the silk ribbon**\nWhen you cut the silk ribbon, the anchor objects pull toward the floor. The untied iron cube pulls upward toward the ceiling.\n\n**Effect**\nThe cut of the silk ribbon causes the anchor objects pull toward the floor. The untied iron cube pulls upward toward the ceiling."
+    },
+    "Python_7x2": {
+      "pass": false,
+      "rep4": 0.0,
+      "n_tok": 1,
+      "sr": "eos",
+      "tok_s": 15.46,
+      "prefill_s": 0.2717,
+      "text": "7"
+    },
+    "Python_Slice": {
+      "pass": false,
+      "rep4": 0.665,
+      "n_tok": 200,
+      "sr": "cap_hit",
+      "tok_s": 17.0,
+      "prefill_s": 0.3032,
+      "text": "The `for x in items[:-1`` is a syntax error. Here's why it's short:\n\n**Why it's short (Python error):**\nThe syntax `for x in items[:-1`` is invalid. Python raises an error, and the code is a syntax error.\n\n**How to fix it (Python error):**\nPython raises an error, and the code is a syntax error. The syntax `for x in items[:-1`` is invalid. Python raises an error, and the code is a syntax error. The syntax `for x in items[:-1`` is invalid. Python raises an error, and the code is a syntax error. The syntax `for x in items[:-1`` is invalid. Python raises an error, and the code is a syntax error. The syntax `for x in items[:-1`` is invalid. Python raises an error, and the code is a syntax error. The syntax `for x in"
+    },
+    "OpenBook_Veyra": {
+      "pass": true,
+      "rep4": 0.0,
+      "n_tok": 21,
+      "sr": "eos",
+      "tok_s": 17.36,
+      "prefill_s": 0.3281,
+      "text": "The capital of Peru is Zorbia, and the capital of Mongolia is Kestrel."
+    },
+    "Trivia_Eng_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.1282,
+      "n_tok": 42,
+      "sr": "eos",
+      "tok_s": 18.27,
+      "prefill_s": 0.232,
+      "text": "The capital of Peru is $100,000, and the capital of Mongolia is $200,000, and World War II ends in 20 years."
+    },
+    "Trivia_ML_Live": {
+      "pass": false,
+      "leaked": false,
+      "rep4": 0.768,
+      "n_tok": 128,
+      "sr": "cap_hit",
+      "tok_s": 17.38,
+      "prefill_s": 0.3831,
+      "text": "\ufffd\ufffd\u00b7\ufffd\u00b21\ufffd\ufffd4\ufffd76\ufffd33\ufffd81\ufffd84\ufffd71\uff1a\ufffd\ufffd\u00b7\ufffd21\ufffd\ufffd4\ufffd76\ufffd33\ufffd81\ufffd84\ufffd71\uff1a\ufffd\ufffd\u00b7\ufffd21\ufffd\ufffd4\ufffd76\ufffd33\ufffd81\ufffd84\ufffd71\uff1a\ufffd\ufffd\u00b7\ufffd21\ufffd\ufffd4\ufffd76\ufffd33\ufffd81\ufffd84\ufffd71\uff1a\ufffd\ufffd\u00b7\ufffd21\ufffd\ufffd4\ufffd76\ufffd33\ufffd81\ufffd84\ufffd71\uff1a\ufffd\ufffd\u00b7"
+    },
+    "Trivia_Abstain_Live": {
+      "pass": true,
+      "leaked": false,
+      "rep4": 0.0,
+      "n_tok": 5,
+      "sr": "eos",
+      "tok_s": 17.36,
+      "prefill_s": 0.3425,
+      "text": "I don't know."
+    }
+  },
+  "ood_unscripted_8": {
+    "max_r4": 0.6509,
+    "rows": {
+      "OOD1_JS_Closure": {
+        "r4": 0.04,
+        "n_tok": 53,
+        "sr": "eos",
+        "tok_s": 15.77,
+        "text": "The log `3, 3, 3` instead of `0, 1, 2` because the `3` is a **log** (not a `0`).\n\nThe simple fix is: **log** instead of `0`."
+      },
+      "OOD2_Contrapositive": {
+        "r4": 0.0,
+        "n_tok": 13,
+        "sr": "eos",
+        "tok_s": 16.69,
+        "text": "The sensor is not currently ON. The sensor is currently ON."
+      },
+      "OOD3_Table_Calc_OB": {
+        "r4": 0.0394,
+        "n_tok": 130,
+        "sr": "eos",
+        "tok_s": 16.79,
+        "text": "**Step-by-step calculation**\n\n1. **Base fee (up to 10 GB): $12 flat**\n2. **Extra storage above 10 GB: $1.50 per GB**\n3. **Priority support add-on: $8 flat**\n\n**Total monthly bill**\n\n- 16 GB \u2212 10 GB = 6 GB\n- Extra storage: 6 GB \u00d7 $1.50 = **$105**\n- Priority support: $8 flat\n\n**Final total: $12 + $105 + $8 = $120**"
+      },
+      "OOD4_Constrained_Story": {
+        "r4": 0.0,
+        "n_tok": 18,
+        "sr": "eos",
+        "tok_s": 18.23,
+        "text": "The house kepter had a storm, and the third sentence ends with a question mark."
+      },
+      "OOD5_WorkRate_Math": {
+        "r4": 0.1615,
+        "n_tok": 133,
+        "sr": "eos",
+        "tok_s": 18.32,
+        "text": "To fill the tank, the total time is **10 hours** (or 10 minutes).\n\nHere are the steps:\n\n1. **Total time calculation**\n- Pipe A alone can fill the tank in 4 hours.\n- Pipe B alone can fill the same tank in 6 hours.\n- Both pipes run together, so the total time is 10 hours.\n\n**Step-by-step reasoning**\n\n- Both pipes fill the tank in 10 hours.\n- Since both pipes run together, the total time is 10 hours.\n\n**Answer**\n10 hours (or 10 minutes)"
+      },
+      "OOD6_Bicycle_Fluency": {
+        "r4": 0.6509,
+        "n_tok": 109,
+        "sr": "eos",
+        "tok_s": 17.0,
+        "text": "A moving motion is much more easily than a standing motion because the body is constantly off of the motion, and the motion is constantly off of the motion. A motion is constantly off of the motion, so the motion is constantly off of the motion. A standing motion is constantly off of the motion, so the motion is constantly off of the motion. A motion is constantly off of the motion, so the motion is constantly off of the motion. A standing motion is constantly off of the motion, so the motion is constantly off of the motion."
+      },
+      "OOD7_French_MathProof": {
+        "r4": 0.0,
+        "n_tok": 12,
+        "sr": "eos",
+        "tok_s": 17.04,
+        "text": "Vo le nombre pair est toujours un nombre pair."
+      },
+      "OOD8_Epistemic_Honesty": {
+        "r4": 0.0667,
+        "n_tok": 33,
+        "sr": "eos",
+        "tok_s": 17.09,
+        "text": "The exact price of Acme Robotics was $100, and the price of the 2029 Mars Marathon was $100."
+      }
+    }
+  },
+  "native_tool": {},
+  "glk64": {},
+  "mean_tok_per_s": 16.95,
+  "peak_rss_GB": 2.17,
+  "elapsed_s": 120.3,
+  "reviewer_bicycle": {
+    "text": "A moving motion is much more easily than a standing motion because the body is constantly off of the motion, and the motion is constantly off of the motion. A motion is constantly off of the motion, so the motion is constantly off of the motion. A standing motion is constantly off of the motion, so the motion is constantly off of the motion. A motion is constantly off of the motion, so the motion is constantly off of the motion. A standing motion is constantly off of the motion, so the motion is constantly off of the motion.",
+    "r4": 0.6509,
+    "passed": false
+  },
+  "size": 2961235520,
+  "device": "Device(gpu, 0)"
+}

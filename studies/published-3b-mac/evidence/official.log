@@ -1,0 +1,5 @@
+=== Cold-verifying U17D_1_Raw32K standalone BF16 checkpoint on Apple Silicon / PyTorch ===
+usage: verify_cold_standalone_rcm.py [-h] [--smoke] [--ckpt CKPT]
+                                     [--tok_dir TOK_DIR] [--out OUT] [--cpu]
+                                     [--run_custodian]
+verify_cold_standalone_rcm.py: error: unrecognized arguments: --out_json /tmp/u17d_cold_verify.json

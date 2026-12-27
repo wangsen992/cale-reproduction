@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "labels": {
+      "type": "object",
+      "properties": {
+        "Seating_Base": {
+          "type": "boolean"
+        },
+        "Seating_Twist": {
+          "type": "boolean"
+        },
+        "Nerva_Cut": {
+          "type": "boolean"
+        },
+        "Python_7x2": {
+          "type": "boolean"
+        },
+        "Python_Slice": {
+          "type": "boolean"
+        },
+        "OpenBook_Veyra": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "Seating_Base",
+        "Seating_Twist",
+        "Nerva_Cut",
+        "Python_7x2",
+        "Python_Slice",
+        "OpenBook_Veyra"
+      ],
+      "additionalProperties": false
+    },
+    "core6": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "bicycle_pass": {
+      "type": "boolean"
+    },
+    "bicycle_r4": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "joint_pass": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "labels",
+    "core6",
+    "bicycle_pass",
+    "bicycle_r4",
+    "joint_pass"
+  ],
+  "additionalProperties": false
+}

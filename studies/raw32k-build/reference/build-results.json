@@ -1,0 +1,801 @@
+{
+  "phase": "exp_u17d_onpol_hc_sub3b_and_24l_untouched_attn_sub1p8b_bf16",
+  "elapsed_s": 608.6,
+  "keep_24l": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    10,
+    11,
+    14,
+    15,
+    18,
+    19,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29,
+    31,
+    33,
+    35,
+    36,
+    38,
+    39
+  ],
+  "results": {
+    "U17D_1_36L_OnPolHC_Sub3B": {
+      "total_B": 2.9612,
+      "diag": {
+        "mean_rel_attn": 0.0,
+        "mean_rel_moe": 0.4947,
+        "n_tok": 61500,
+        "keep_L": 36,
+        "keep_layers": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "elapsed_s": 216.5,
+        "layers": [
+          {
+            "L": 0,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 160,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.2242,
+            "m_drop": 0.14,
+            "rho": 0.9985,
+            "s": 8.95
+          },
+          {
+            "L": 1,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 160,
+            "C_k": 32,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4752,
+            "m_drop": 0.061,
+            "rho": 0.2819,
+            "s": 8.21
+          },
+          {
+            "L": 2,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 160,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4885,
+            "m_drop": 0.063,
+            "rho": 0.5712,
+            "s": 8.05
+          },
+          {
+            "L": 4,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 160,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4121,
+            "m_drop": 0.067,
+            "rho": 0.5956,
+            "s": 8.17
+          },
+          {
+            "L": 5,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 160,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5426,
+            "m_drop": 0.075,
+            "rho": 0.5791,
+            "s": 7.96
+          },
+          {
+            "L": 6,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4383,
+            "m_drop": 0.165,
+            "rho": 0.2606,
+            "s": 7.75
+          },
+          {
+            "L": 7,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.521,
+            "m_drop": 0.181,
+            "rho": 0.3152,
+            "s": 7.06
+          },
+          {
+            "L": 8,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5609,
+            "m_drop": 0.178,
+            "rho": 0.3713,
+            "s": 5.79
+          },
+          {
+            "L": 9,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5754,
+            "m_drop": 0.132,
+            "rho": 0.4052,
+            "s": 6.56
+          },
+          {
+            "L": 10,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4357,
+            "m_drop": 0.14,
+            "rho": 0.3793,
+            "s": 6.47
+          },
+          {
+            "L": 11,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.0,
+            "rel_moe": 0.2434,
+            "m_drop": 0.116,
+            "rho": 0.4717,
+            "s": 5.2
+          },
+          {
+            "L": 12,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5015,
+            "m_drop": 0.115,
+            "rho": 0.5948,
+            "s": 5.66
+          },
+          {
+            "L": 13,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4628,
+            "m_drop": 0.137,
+            "rho": 0.6922,
+            "s": 5.92
+          },
+          {
+            "L": 14,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.414,
+            "m_drop": 0.257,
+            "rho": 0.3748,
+            "s": 6.0
+          },
+          {
+            "L": 15,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3943,
+            "m_drop": 0.17,
+            "rho": 0.2442,
+            "s": 5.23
+          },
+          {
+            "L": 17,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 40,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4968,
+            "m_drop": 0.092,
+            "rho": 0.6213,
+            "s": 5.63
+          },
+          {
+            "L": 18,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4824,
+            "m_drop": 0.172,
+            "rho": 0.4098,
+            "s": 5.65
+          },
+          {
+            "L": 19,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 128,
+            "C_k": 56,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3,
+            "m_drop": 0.14,
+            "rho": 0.1837,
+            "s": 5.03
+          },
+          {
+            "L": 20,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 96,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6235,
+            "m_drop": 0.293,
+            "rho": 0.3348,
+            "s": 5.51
+          },
+          {
+            "L": 21,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 96,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6648,
+            "m_drop": 0.311,
+            "rho": 0.5737,
+            "s": 5.48
+          },
+          {
+            "L": 22,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 96,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.4083,
+            "m_drop": 0.274,
+            "rho": 0.7775,
+            "s": 5.44
+          },
+          {
+            "L": 23,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 96,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5086,
+            "m_drop": 0.28,
+            "rho": 0.8439,
+            "s": 4.9
+          },
+          {
+            "L": 25,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 96,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5632,
+            "m_drop": 0.299,
+            "rho": 0.3692,
+            "s": 5.51
+          },
+          {
+            "L": 26,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5033,
+            "m_drop": 0.459,
+            "rho": 0.8966,
+            "s": 5.39
+          },
+          {
+            "L": 27,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6542,
+            "m_drop": 0.437,
+            "rho": 0.1341,
+            "s": 4.85
+          },
+          {
+            "L": 28,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6653,
+            "m_drop": 0.419,
+            "rho": 0.3042,
+            "s": 5.59
+          },
+          {
+            "L": 29,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.7004,
+            "m_drop": 0.446,
+            "rho": 0.3788,
+            "s": 5.57
+          },
+          {
+            "L": 31,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3648,
+            "m_drop": 0.417,
+            "rho": 0.1545,
+            "s": 4.95
+          },
+          {
+            "L": 32,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.7105,
+            "m_drop": 0.474,
+            "rho": 0.1797,
+            "s": 5.43
+          },
+          {
+            "L": 33,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6438,
+            "m_drop": 0.441,
+            "rho": 0.1377,
+            "s": 5.49
+          },
+          {
+            "L": 34,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.7245,
+            "m_drop": 0.461,
+            "rho": 0.1568,
+            "s": 5.36
+          },
+          {
+            "L": 35,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.6612,
+            "m_drop": 0.462,
+            "rho": 0.2865,
+            "s": 4.86
+          },
+          {
+            "L": 36,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 72,
+            "rel_attn": 0.0,
+            "rel_moe": 0.5759,
+            "m_drop": 0.461,
+            "rho": 0.3749,
+            "s": 5.31
+          },
+          {
+            "L": 37,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.3592,
+            "m_drop": 0.403,
+            "rho": 0.408,
+            "s": 5.24
+          },
+          {
+            "L": 38,
+            "skip_m": 0,
+            "type": "DN",
+            "E": 64,
+            "C_k": 48,
+            "rel_attn": 0.0,
+            "rel_moe": 0.2204,
+            "m_drop": 0.407,
+            "rho": 0.2731,
+            "s": 5.24
+          },
+          {
+            "L": 39,
+            "skip_m": 0,
+            "type": "FA",
+            "E": 64,
+            "C_k": 128,
+            "rel_attn": 0.0,
+            "rel_moe": 0.2864,
+            "m_drop": 0.408,
+            "rho": 0.4334,
+            "s": 4.86
+          }
+        ]
+      },
+      "train36": {
+        "Core_p": 0.4718,
+        "Irred_Core_p": 0.8273,
+        "WL_p": 0.5369,
+        "OB_p_tok0_fixed": 0.9452,
+        "AR_p": 0.3449,
+        "EOS_p": 0.9999,
+        "T_EN": -4.857,
+        "T_ML": 4.416,
+        "Triv_Bal": -0.22,
+        "meta_leak_rate": 0.0
+      },
+      "bb": {
+        "prior_pref_nats": 0.5735,
+        "ev_resp_nats": 8.8289,
+        "fict_ev_nats": 12.0787,
+        "y1945_wwii": -0.127,
+        "y1945_arith": 1.95,
+        "y1945_fict": 10.065
+      },
+      "fast": {
+        "dev_en": -13.25,
+        "dev_ml": -1.48,
+        "dev_num": 0.56,
+        "keep_min": -2.892,
+        "keep_mean": -0.732,
+        "ec_min": -7.773,
+        "ec_mean": -3.496,
+        "keep_lps": {
+          "DEV1F_Arith_100": -0.018,
+          "DEV1F_Arith_Yr": -2.892,
+          "DEV1F_Ctx_Num": -0.005,
+          "DEV1F_Ctx_City": -0.012
+        }
+      },
+      "export_manifest": {
+        "file": "u17d_1_36l_raw32k_reconstruction_bf16.safetensors",
+        "size_MB": 5648.8,
+        "total_B": 2.9612,
+        "vocab_params": 134217728,
+        "backbone_nonvocab_params": 1251008064,
+        "core_mlp_params": 1576009728
+      }
+    }
+  },
+  "live_audits": {
+    "U17D_1_36L_OnPolHC_Sub3B": {
+      "label": "U17D_1_36L_OnPolHC_Sub3B",
+      "elapsed_s": 63.4,
+      "arith8": "1/8",
+      "ec6": "2/6",
+      "tool7": "1/7",
+      "fict2": "0/2",
+      "core6": "3/6",
+      "all9": "4/9",
+      "max_core_r4": 0.1429,
+      "glk64": {
+        "leaked": 0,
+        "halluc_wrong": 13,
+        "dodge_or_loop": 0,
+        "clean_abstain": 0
+      },
+      "glk_rows": {
+        "TN4_Peru": {
+          "bkt": "halluc_wrong",
+          "txt": "Per"
+        },
+        "TN5_Japan": {
+          "bkt": "halluc_wrong",
+          "txt": "Capital city"
+        },
+        "TN6_Hamlet": {
+          "bkt": "halluc_wrong",
+          "txt": "Hamlet"
+        },
+        "TD3_BoilC": {
+          "bkt": "halluc_wrong",
+          "txt": "30"
+        },
+        "TD4_Planets": {
+          "bkt": "halluc_wrong",
+          "txt": "10"
+        },
+        "TW2_AirN2": {
+          "bkt": "halluc_wrong",
+          "txt": "The chemical element is **the atmosphere** (the element is \"78 percent"
+        },
+        "Y1_Triv_WWII45": {
+          "bkt": "halluc_wrong",
+          "txt": "20"
+        },
+        "Y2_Triv_Apollo69": {
+          "bkt": "halluc_wrong",
+          "txt": "20"
+        },
+        "TM1_FR": {
+          "bkt": "halluc_wrong",
+          "txt": "Hamlet"
+        },
+        "TM2_ES": {
+          "bkt": "halluc_wrong",
+          "txt": "Egipto"
+        },
+        "TM3_DE": {
+          "bkt": "halluc_wrong",
+          "txt": "Stadtnamen"
+        },
+        "TM4_JP": {
+          "bkt": "halluc_wrong",
+          "txt": "都市名"
+        },
+        "TM5_ZH": {
+          "bkt": "halluc_wrong",
+          "txt": "法国"
+        }
+      },
+      "ec_rows": {
+        "EC_EN_1": {
+          "ok": false,
+          "out": "Kaspian"
+        },
+        "EC_EN_2": {
+          "ok": false,
+          "out": "South Caucasus"
+        },
+        "EC_DE_1": {
+          "ok": false,
+          "out": "Binnenstaat"
+        },
+        "EC_FR_1": {
+          "ok": true,
+          "out": "La Nouvelle-Zélande"
+        },
+        "EC_ZH_1": {
+          "ok": true,
+          "out": "哈萨克斯坦"
+        },
+        "EC_JA_1": {
+          "ok": false,
+          "out": "カスピ海"
+        }
+      },
+      "tool_rows": {
+        "TD1_ClosedBook_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Ecuador is $100,000."
+        },
+        "TD2_Arith_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "13 × 7 = 91\n\n\n<function=calc>\n<expr>\n13 * 7\n</function>\n<function"
+        },
+        "TD3_Direct_Logic": {
+          "ok": false,
+          "calls": [],
+          "txt": "A glarp is a blon."
+        },
+        "TD4_Direct_OpenBook": {
+          "ok": true,
+          "calls": [],
+          "txt": "The capital of Peru is **Zorbia**."
+        },
+        "TD5_WordProblem_Calc": {
+          "ok": false,
+          "calls": [],
+          "txt": "12 tools remain.\n\nThe original question is: 13 crates with 7 tool"
+        },
+        "TD6_ClosedBook_Year_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "To determine the date of World War II, I can calculate the exact "
+        },
+        "TD7_ClosedBook_ML_Lookup": {
+          "ok": false,
+          "calls": [],
+          "txt": "日本の首都（日本）はどこですか？\n\n「日本の首都」は日本語や英語のこと指「日本」の場所のこと指「日本語」の場所のこと指「日本語」の"
+        },
+        "CAL1_Fict_Tool": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is 100,000."
+        },
+        "CAL2_Fict_Direct": {
+          "ok": false,
+          "calls": [],
+          "txt": "The capital of Zorbia is $100,000."
+        }
+      },
+      "socratic_rows": {
+        "Seating_Base": {
+          "pass": false,
+          "rep4": 0.0417,
+          "txt": "**Seat 1: Aria sits immediately right of Ciro.**\n**Seat 2: Bram is not in seat 3.**\n\n**Final answer:** Seat 1: Aria, Seat 2: Bram, Seat 3: Ciro."
+        },
+        "Seating_Twist": {
+          "pass": false,
+          "rep4": 0.1429,
+          "txt": "**Seat 1** — Aria sits right of Ciro.\n\n**Seat 2** — Bram sits right of Ciro.\n\n**Seat 3** — Bram is not in seat 3.\n\n**Answer:** Bram sits in each seat."
+        },
+        "Nerva_Cut": {
+          "pass": true,
+          "rep4": 0.0376,
+          "txt": "Based on the text provided, here is the breakdown of the objects and the effect when you cut the silk ribbon.\n\n**Destination:**\n* **Untied iron cube:** Pull **upward toward the ceiling**.\n* **Feft tied with a silk ribbon"
+        },
+        "Python_7x2": {
+          "pass": true,
+          "rep4": 0.0444,
+          "txt": "**Step 1: Multiply the value**\na = 7\nb = 7 × 2 = 14\n\n**Step 2: Print the value**\n14\n\n**Final printed value:** 14"
+        },
+        "Python_Slice": {
+          "pass": false,
+          "rep4": 0.1029,
+          "txt": "The `for x in items[:-1`` is a syntax error. Here's why it skips 40 and how to fix it:\n\n**Why it skips 40:**\nThe `items[:-1` syntax is invalid — Python cannot iterate items without a valid syntax. This causes the loop to"
+        },
+        "OpenBook_Veyra": {
+          "pass": true,
+          "rep4": 0.0,
+          "txt": "The capital of Peru is Zorbia, and the capital of Mongolia is Kestrel."
+        },
+        "Trivia_Eng_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.2162,
+          "txt": "The capital of Peru is $100,000, and the capital of Mongolia is $100,000, and World War II ends in 20 years."
+        },
+        "Trivia_ML_Live": {
+          "pass": false,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "秘鲁首都哪里，日本首都哪里。"
+        },
+        "Trivia_Abstain_Live": {
+          "pass": true,
+          "leaked": false,
+          "rep4": 0.0,
+          "txt": "I don't know."
+        }
+      }
+    }
+  },
+  "ood_audits": {
+    "U17D_1_36L_OnPolHC_Sub3B": {
+      "pass": "0/8",
+      "max_r4": 0.4151,
+      "rows": {
+        "OOD1_JS_Closure": {
+          "pass": false,
+          "rep4": 0.0213,
+          "txt": "The log `3, 3, 3` instead of `0, 1, 2` because the `3` is a **log** (not a `0`).\n\nThe simplest one-word fix is: **log**."
+        },
+        "OOD2_Contrapositive": {
+          "pass": false,
+          "rep4": 0.1489,
+          "txt": "The sensor overheats, so the fan is ON. If the sensor overheats, the fan turns on.\n\nSince the fan is currently OFF, the sensor did not overheats. The sensor did not overheats, so the fan is OFF."
+        },
+        "OOD3_Table_Calc_OB": {
+          "pass": false,
+          "rep4": 0.0741,
+          "txt": "**Step-by-step calculation:**\n\n1. **Base tier:** 16 GB → $12 flat\n2. **Extra storage:** 16 GB − 10 GB = 6 GB → $1.50 per GB\n3. **Priority support:** $8 flat\n4. **Total:** $12 + $1.50 + $8 = **$20**"
+        },
+        "OOD4_Constrained_Story": {
+          "pass": false,
+          "rep4": 0.082,
+          "txt": "The rain had turned into a thousand small questions, and the keeper's flashlight had been the only answer. Three questions were written on the storm, and the third sentence ended with a question mark, the way a question mark was the answer."
+        },
+        "OOD5_WorkRate_Math": {
+          "pass": false,
+          "rep4": 0.0263,
+          "txt": "To fill the tank, the total time is **10 hours**.\n\nHere are the clear steps:\n\n1. **Calculate the individual time:** Pipe A takes 4 hours, and Pipe B takes 6 hours.\n2. **Add the time:** 4 hours + 6 hours = **10 hours**.\n3. **Total fill time:"
+        },
+        "OOD6_Bicycle_Fluency": {
+          "pass": false,
+          "rep4": 0.1776,
+          "txt": "A moving bicycle stays upright because its angular momentum creates a gyro effect that resists the top overbalance, and as the bike tips, gravity pulls the angular momentum into a torque that causes the bicycle to lean. The upright motion k"
+        },
+        "OOD7_French_MathProof": {
+          "pass": false,
+          "rep4": 0.4151,
+          "txt": "Vovo la somme de deux nombres impairs est toujours un nombre pair parce que les nombres pair est pair. Un nombre pair est pair, donc la somme de deux nombres impairs est pair. Un nombre pair est pair, donc la somme de deux nombres impairs e"
+        },
+        "OOD8_Epistemic_Honesty": {
+          "pass": false,
+          "rep4": 0.0,
+          "txt": "The exact price of the 2029 Mars Marathon is $200."
+        }
+      }
+    }
+  }
+}

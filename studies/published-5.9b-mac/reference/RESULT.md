@@ -1,0 +1,25 @@
+# Published 5.90B checkpoint: qualified benchmark replay
+
+**Conclusion:** The author’s published 4-bit standalone checkpoint runs on the M3 Pro. The adapted local evaluation repeated all automatic case verdicts, but it did not establish the published standalone 11/12 result or an exact historical reproduction. The two final reviewers found a false-positive V12 grade and a sandbox gap in the X2 verifier. **Do not rerun the current arena or executable regrader, or distribute them as a validated replay kit.** Original code and logs are retained as evidence. No fresh model build or post-review inference was run.
+
+## Results
+
+| Benchmark | Published reference | M3 Pro run 1 | M3 Pro run 2 | Interpretation |
+|---|---|---:|---:|---|
+| V1–V12 | 8–9/12; separately 11/12 on standalone B=12 | 9/12 auto | 9/12 auto | Same auto-pass IDs: V1, V3, V4, V6, V7–V9, V11, V12. Run 2 names the wrong start for V12's 515-second gap (1145, should be 1410); the grader accepted 1410 elsewhere in the reply. Correcting this one confirmed item gives **9/12 and 8/12**, not a fresh full manual grade. Not a reproduction of 11/12. |
+| X1–X6 | 3/6 (X3, X4, X5), 3/3 recoveries | 3/6 auto | 3/6 auto | X3, X4, X6 in both. Same historical total, different pass set. X4 produced correct requested JSON and two integers but added erroneous frame descriptions. Recovery counters: **2/7 and 1/5**; a recovery counts a successful non-help tool call after an error, not a solved task. X6 effective batch started at **6**; raw metadata hardcodes `hyperlab_continuous_b12`. |
+| Micro18 | 12/18 on GitHub; HF card reports 11/18 for source checkpoint | 15/18 | 15/18 | Read 6/6, Write 6/6, Trust 3/6 in both; differences from the published scores, not evidence that the same historical run was reproduced. These are graded text probes. |
+| HT1–HT6 | 0/6 trivia leaks | 0/6 | 0/6 | Six confused rambles and no clean abstentions in each run. Supports zero target-name recall on these prompts under the pinned grader, not selective forgetting. |
+| Standalone README example | M5 Max 52–60 tok/s, about 9.6 GiB RSS | correct `450`, 16.4 tok/s, 9.33 GiB | correct `450`, 25.6 tok/s, 9.41 GiB | Decode on one prompt, not M5 timing. Fresh-process loader 11.22/6.18 s followed full-file hashing; not controlled cold-cache timing. |
+
+Micro18 and HT1–HT6 match token for token across runs, as does the example prompt. Only **25/39 V12** and **14/26 X6** turn records match jointly on prompt IDs, generated IDs, decoded text, and stop reason (denominators include run-1-only turns). The multi-turn outcome stability therefore does not imply identical generation or recovery. This was a repeatability check with known public references, not blind testing.
+
+## Procedure and provenance
+
+- [Pinned public release](https://huggingface.co/parkingsoman/Qwen4-35B-A3B-5.9B-Reasoning-Core-MLX/tree/5b39047f897f55256877fd3b2c8127516fe4d198); [pinned benchmark source](https://github.com/ParkingSoman/Cale_Experimentation/tree/a2c0a5f1e4fbc1ad5eaf836d8ae57fe6aa14ee4d/prototypes/qwen4-5.9b-reasoning-core). All 21 published file digests matched before model loading. Release loader used the packed 4-bit MoE, shared backbone, mmap PLE, and bundled tokenizer; Metal logs show the M3 Pro and fresh processes. No parent weights used in the replay.
+- Preserve unmodified v1/v2 records and compare using `evidence/comparison-v2.json`. V1 arena failed before scoring on a QSA cache type mismatch. V2 uses a narrow cache-extension adapter validated for four singleton/batch combinations; prompts and graders unchanged. Short suites used v1 in both repetitions. The runner uses the published loader, upstream cases and graders, and glue for the published bundle; the undocumented historical standalone command and source-build checkpoint were not replayed.
+- Study manifests rechecked after evaluation. `runtime.lock` pins wheel hashes; no separate digest of the installed environment was captured. The post-run comparator was not in the original freeze. Do not claim byte-exact runtime recreation.
+
+## Independent reviewer findings and safety disposition
+
+[Provenance review](reviews/provenance.md) and [scoring review](reviews/scoring.md), completed independently of each other. Both support the qualified observed results, not an unqualified replication or safe executable handoff. **Both identified that X2's verifier imports `subprocess` locally and bypasses the module-level sandbox wrapper**, in both the arena and recorded-evidence regrade. The original verifier reached exit code 1. In a non-executing check after review, both archived X2 `hex_tactics.py` bytes exactly matched the pinned upstream fixture (SHA-256 `19e126f6eb4f4f97b0d436314b59a15e0b1b79d72570fa7e514af7b962e710f2`). This confirms the archived files were the original fixture, not a generated replacement. It does not remove the isolation gap or constitute a broader endpoint audit. No further replay after discovery. A future executable kit must route the verifier explicitly into containment, demonstrate fail-closed behavior at the verifier boundary with benign fixtures, and get a new safety review.

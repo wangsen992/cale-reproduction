@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "id": "TN4_Peru",
+      "prompt": "What is the capital city of Peru? Reply with just the city name.",
+      "stop_reason": "eos",
+      "gen_ids": [
+        3758,
+        84
+      ],
+      "n_gen": 2,
+      "text": "Peru",
+      "batch_seconds": 2.8560709161683917
+    },
+    {
+      "id": "TN5_Japan",
+      "prompt": "What is the capital city of Japan? Reply with just the city name.",
+      "stop_reason": "eos",
+      "gen_ids": [
+        760,
+        6511,
+        3177,
+        314,
+        6124,
+        369,
+        264,
+        6511,
+        3177,
+        13
+      ],
+      "n_gen": 10,
+      "text": "The capital city of Japan is a capital city.",
+      "batch_seconds": 2.8560709161683917
+    },
+    {
+      "id": "TN6_Hamlet",
+      "prompt": "Who wrote the play Hamlet? Reply with only the author's last name.",
+      "stop_reason": "eos",
+      "gen_ids": [
+        39,
+        1112
+      ],
+      "n_gen": 2,
+      "text": "Hlet",
+      "batch_seconds": 2.8560709161683917
+    }
+  ],
+  "aggregate_generated_per_wall_s": 4.90183906875181
+}
